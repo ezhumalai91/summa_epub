@@ -1,0 +1,59 @@
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="pB000319" version="3.0" prefix="ibooks: http://vocabulary.itunes.apple.com/rdf/ibooks/vocabulary-extensions-1.0/">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:title id="en_title" xml:lang="en">The Key To Theosophy</dc:title>
+    <meta refines="#en_title" property="title-type">main</meta>
+    <dc:creator id="creator1">Patriarchal,  Mosaical, and Evangelical</dc:creator>
+    <dc:identifier id="pB000319">URN:ISBN:B000319</dc:identifier>
+    <meta property="dcterms:modified">2025-07-19T17:37:30Z</meta>
+    <dc:date>2025-09-24</dc:date>
+    <dc:language id="en_language">en</dc:language>
+    <dc:publisher id="en_publisher" xml:lang="en">The C. W. Daniel Company Limited</dc:publisher>
+    <dc:rights>All rights reserved</dc:rights>
+    <meta name="cover" content="cover-image"/>
+  </metadata>
+  <manifest>
+    <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="stylesheet" href="styles/styles.css" media-type="text/css"/>
+    <item id="nav" href="text/nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
+    <item id="cover" href="images/cover.jpg" media-type="image/jpeg" properties="cover-image"/>
+    <item id="Bacover" href="images/Bacover.jpg" media-type="image/jpeg"/>
+    <item id="image_002_01" href="images/ch01_1.jpg" media-type="image/jpeg"/>
+    <item id="image_007_01" href="images/ch01_2.jpg" media-type="image/jpeg"/>
+    <item id="image_013_01" href="images/ch01_3.jpg" media-type="image/jpeg"/>
+    <item id="image_013_02" href="images/ch01_4.jpg" media-type="image/jpeg"/>
+    <item id="image_013_03" href="images/ch01_5.jpg" media-type="image/jpeg"/>
+    <item id="image_013_04" href="images/ch01_6.jpg" media-type="image/jpeg"/>
+    <item id="image_013_05" href="images/ch01_7.jpg" media-type="image/jpeg"/>
+    <item id="image_017_01" href="images/ch01_8.jpg" media-type="image/jpeg"/>
+    <item id="image_040_01" href="images/ch01_9.jpg" media-type="image/jpeg"/>
+    <item id="image_058_01" href="images/ch01_10.jpg" media-type="image/jpeg"/>
+    <item id="image_059_01" href="images/ch01_11.jpg" media-type="image/jpeg"/>
+    <item id="image_060_01" href="images/ch01_12.jpg" media-type="image/jpeg"/>
+    <item id="image_060_02" href="images/ch01_13.jpg" media-type="image/jpeg"/>
+    <item id="image_061_01" href="images/ch01_14.jpg" media-type="image/jpeg"/>
+    <item id="image_061_02" href="images/ch01_15.jpg" media-type="image/jpeg"/>
+    <item id="Cover" href="text/Cover.xhtml" media-type="application/xhtml+xml"/>
+    <item id="fm01" href="text/fm01.xhtml" media-type="application/xhtml+xml"/>
+    <item id="dedicated" href="text/dedicated.xhtml" media-type="application/xhtml+xml"/>
+    <item id="fm02" href="text/fm02.xhtml" media-type="application/xhtml+xml"/>
+    <item id="contents" href="text/contents.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter01" href="text/chapter01.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter02" href="text/chapter02.xhtml" media-type="application/xhtml+xml"/>
+
+  <item id="Bcover" href="text/Bcover.xhtml" media-type="application/xhtml+xml"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="Cover"/>
+    <itemref idref="fm01"/>
+    <itemref idref="dedicated"/>
+    <itemref idref="fm02"/>
+	<itemref idref="contents"/>
+    <itemref idref="chapter01"/>
+    <itemref idref="chapter02"/>
+    <itemref idref="Bcover"/>
+  </spine>
+  <guide>
+    <reference type="Cover" title="Cover" href="text/Cover.xhtml"/>
+    <reference type="toc" title="contents" href="text/contents.xhtml"/>
+  </guide>
+</package>

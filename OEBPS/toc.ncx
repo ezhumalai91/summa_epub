@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<ncx version="2005-1" xmlns="http://www.daisy.org/z3986/2005/ncx/" xml:lang="en">
+<head>
+<meta name="dtb:uid" content="URN:ISBN:B000319"/>
+<meta name="dtb:depth" content="1"/>
+<meta name="dtb:totalPageCount" content="164"/>
+<meta name="dtb:maxPageNumber" content="164"/>
+</head>
+<docTitle>
+<text>An Apparatus</text>
+</docTitle>
+<docAuthor>
+<text>Patriarchal,  Mosaical, and Evangelical</text>
+</docAuthor>
+<navMap>
+<navPoint id="l2" playOrder="1"><navLabel><text>Contents</text></navLabel><content src="text/contents.xhtml"/></navPoint>
+<navPoint id="l3" playOrder="2"><navLabel><text>An Apparatus</text></navLabel><content src="text/chapter01.xhtml"/></navPoint>
+<navPoint id="l4" playOrder="3"><navLabel><text>SECT. I</text></navLabel><content src="text/chapter01.xhtml#s1"/></navPoint>
+<navPoint id="l5" playOrder="4"><navLabel><text>Of the Patriarchal Dispensation</text></navLabel><content src="text/chapter01.xhtml#s2"/></navPoint>
+<navPoint id="l6" playOrder="5"><navLabel><text>The Report: The Coulombs</text></navLabel><content src="text/chapter02.xhtml"/></navPoint>
+</navMap>
+</ncx>
